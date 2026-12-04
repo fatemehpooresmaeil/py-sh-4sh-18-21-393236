@@ -9,7 +9,7 @@ while True:
     name=input("name:")
     if name=="" or name==" " or name=="  ":
         print("name ra vared konid:")
-        break
+        continue
 
     if name.isalpha()==True:
         if name.istitle()==True:
@@ -73,7 +73,7 @@ while True:
         print("code_posti ro vared konid:")
         continue
 
-    if code_posti.isdigit()==True:
+    if code_posti.isdigit() == True and len(code_posti) == 10:
         print("code_posti sabt shod")
         break
 
